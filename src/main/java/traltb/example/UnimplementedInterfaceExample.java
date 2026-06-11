@@ -1,0 +1,9 @@
+package traltb.example;
+
+interface Drawable {
+    void draw();
+}
+
+abstract class Circle implements Drawable {
+    // Missing draw() implementation â†’ compile error
+}
